@@ -1,1 +1,30 @@
-Hola, soy Javiera Arévalo, tengo 23 años y soy estudiante de Ingeniería Civil Industrial en la Universidad de Chile. Además, prontamente haré mi postulación para poder entrar al magíster de Data Science en la misma universidad. En un futuro me gustaría poder trabajar en un área que me permita mezclar el área de los datos con el marketing porque son dos cosas que me gustan mucho y que se pueden complementar de buena forma. Mis gustos personales son principalmente leer, ver películas o series y además soy muy fan de los perritos, tengo uno que se llama Jake :)
+<!-- Perfil: jarevalodd -->
+
+<h1 align="center">¡Hola! Soy Javiera Arévalo 👋</h1>
+
+<p align="center">
+Estudiante de <b>Ingeniería Civil Industrial</b> en la <b>Universidad de Chile</b> 
+
+---
+
+## 🧑‍🎓 Sobre mí
+- 23 años, Chile 🇨🇱  
+- Intercambio en la **Universidad de Linköping (Suecia)** — curso de **liderazgo**  
+
+
+## 🚀 Intereses
+-  En un futuro me encantaría trabajar en un área que combine **datos y marketing**,  
+dos temas que me apasionan y que se complementan de gran forma.  
+
+
+## 📚 Actualmente
+- Preparando la postulación al **Magíster en Data Science** (UChile)
+
+## 💬 Algo personal
+- Me encanta **leer** y ver **películas/series**  
+- 🐶 Soy muy fan de los perritos: mi perro se llama **Jake** 💚
+
+---
+
+<p align="center">
+</p>
